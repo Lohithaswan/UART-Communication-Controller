@@ -1,0 +1,14 @@
+# Icarus Verilog compiled simulation images
+*.vvp
+
+# Waveform dumps
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
